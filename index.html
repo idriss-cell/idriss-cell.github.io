@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio Idriss Elimi</title>
+<meta name="claude:search" content="Portfolio de compétences d'un étudiant en BUT GEII, parcours électronique et systèmes embarqués. La page présente quatre compétences (concevoir, vérifier, maintenir, implanter) reliées par une ligne façon plan de métro, avec auto-évaluations, preuves tirées de projets et TP, et un CV numérique.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1116);--ink:light-dark(#111418,#eef1f5);--mute:light-dark(#4d5562,#a9b1bd);--line:light-dark(#e3e6ea,#262c35);--card:light-dark(#f6f7f9,#161b22);--r:#e6261f;--b:#0a5cff;--a:#ffb400;--g:#00a05a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.05;margin:0}
+h2{font-size:clamp(30px,5vw,44px)}h3{font-size:21px;line-height:1.2}
+p{margin:0 0 12px}a{color:inherit}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}
+.scroll{overflow-x:auto}html{scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{border-bottom:1px solid var(--line);background:var(--bg)}
+nav .w{display:flex;gap:6px;padding-block:10px;overflow-x:auto}
+nav a{flex:none;text-decoration:none;font-weight:600;font-size:15px;padding:10px 14px;border-radius:99px}
+nav a:hover,nav a:focus-visible{background:var(--card)}
+@media(min-width:900px){nav{position:sticky;top:0;z-index:5}}
+</style>
+<nav><div class="w">
+<a href="#ligne">Ma ligne</a><a href="#concevoir">Concevoir</a><a href="#verifier">Vérifier</a><a href="#maintenir">Maintenir</a><a href="#implanter">Implanter</a><a href="#projets">Projets</a><a href="#cv">CV</a>
+</div></nav>
+
+<style>
+.hero{padding:48px 0 28px}
+.hero h1{font-size:clamp(40px,7vw,64px)}
+.hero .sub{font-size:clamp(18px,2.4vw,22px);color:var(--mute);margin:14px 0 22px;max-width:60ch}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{border:2px solid var(--ink);border-radius:99px;padding:5px 14px;font-weight:600;font-size:15px}
+.map{margin-top:34px;background:var(--card);border-radius:18px;padding:22px 18px 10px}
+.map svg{width:100%;height:auto;display:block}
+.map text{font-family:Figtree,sans-serif;fill:var(--ink)}
+.map .lbl{font-weight:800;font-size:22px}.map .n{font-size:16px;fill:var(--mute)}
+</style>
+<header class="hero w" id="ligne">
+<h1>Idriss Elimi</h1>
+<p class="sub">Étudiant en 2e année de BUT Génie Électrique et Informatique Industrielle, parcours Électronique et Systèmes Embarqués, à l'IUT de Cergy-Pontoise. Sur cette page, je présente où j'en suis sur les quatre compétences du BUT2, avec mon auto-évaluation et les projets qui me servent de preuves.</p>
+<div class="tags"><span>Électronique analogique et numérique</span><span>Programmation C sur microcontrôleur</span><span>VHDL sur FPGA</span><span>BUT1 validé : Concevoir et Vérifier</span></div>
+<div class="map" aria-label="Ma ligne de compétences">
+<svg viewBox="0 0 1000 250" role="img">
+<path d="M40 70 H300 L360 130 H640 L700 70 H960" fill="none" stroke="var(--ink)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<g><circle cx="120" cy="70" r="20" fill="var(--bg)" stroke="var(--r)" stroke-width="10"/><text class="lbl" x="120" y="128" text-anchor="middle">Concevoir</text><text class="n" x="120" y="152" text-anchor="middle">Niveau 2 · 13/20</text></g>
+<g><circle cx="420" cy="130" r="20" fill="var(--bg)" stroke="var(--b)" stroke-width="10"/><text class="lbl" x="420" y="188" text-anchor="middle">Vérifier</text><text class="n" x="420" y="212" text-anchor="middle">Niveau 2 · 14/20</text></g>
+<g><circle cx="580" cy="130" r="20" fill="var(--bg)" stroke="var(--a)" stroke-width="10"/><text class="lbl" x="580" y="188" text-anchor="middle">Maintenir</text><text class="n" x="580" y="212" text-anchor="middle">Niveau 1 · 12/20</text></g>
+<g><circle cx="880" cy="70" r="20" fill="var(--bg)" stroke="var(--g)" stroke-width="10"/><text class="lbl" x="880" y="128" text-anchor="middle">Implanter</text><text class="n" x="880" y="152" text-anchor="middle">Niveau 1 · 13/20</text></g>
+</svg>
+</div>
+</header>
+
+<style>
+.comp{padding:56px 0;border-top:1px solid var(--line)}
+.comp .head{display:flex;gap:18px;align-items:center;margin-bottom:10px}
+.dot{flex:none;width:46px;height:46px;border-radius:50%;border:10px solid var(--c);background:var(--bg)}
+.lvl{color:var(--mute);font-size:19px;margin:0 0 22px;max-width:70ch}
+.top{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;margin-bottom:18px}
+.score b{display:block;font-size:56px;line-height:1;color:var(--c)}.score span{font-weight:600}
+.bar{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin-top:12px}
+.bar div{font-size:13px;text-align:center;padding:6px 2px;border-radius:6px;background:var(--line)}
+.bar .on{background:var(--c);color:#fff;font-weight:600}
+#maintenir .bar .on,#maintenir .seg .on{color:#111}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:18px}
+.box{background:var(--card);border-radius:16px;padding:20px}
+.box h3{margin-bottom:12px}
+.it{padding:10px 0;border-top:1px solid var(--line)}.it:first-of-type{border-top:0}
+.seg{display:grid;grid-template-columns:repeat(6,1fr);gap:3px;margin-top:6px}
+.seg span{height:8px;border-radius:4px;background:var(--line)}.seg .on{background:var(--c)}
+.seg+small{display:block;font-size:13px;color:var(--mute);margin-top:4px}
+ul.p{margin:0;padding-left:20px}.tg{font-style:normal;font-size:13px;font-weight:600;white-space:nowrap;padding:1px 8px;border-radius:6px;border:1.5px solid var(--c)}ul.p li{margin-bottom:8px}
+.res{display:flex;flex-wrap:wrap;gap:6px}.res span{font-size:14px;padding:4px 10px;border-radius:8px;border:2px solid var(--c)}
+.refl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;margin-top:18px}
+.refl div{border-left:6px solid var(--c);padding:4px 0 4px 16px}
+.refl strong{display:block;margin-bottom:6px}
+.ph{margin:0;background:var(--card);border-radius:16px;overflow:hidden;max-width:560px}.ph img{display:block;width:100%;height:auto}.ph figcaption{padding:12px 16px;font-size:15px;color:var(--mute)}
+</style>
+<main id="comps"></main>
+
+<style>
+#projets{padding:56px 0;border-top:1px solid var(--line)}
+.proj{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:18px;margin-top:26px}
+.pj{background:var(--card);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:8px}
+.pj .meta{color:var(--mute);font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:8px}
+.chips i{font-style:normal;font-size:13px;font-weight:600;padding:3px 10px;border-radius:99px;color:#fff;background:var(--c)}
+</style>
+<section id="projets"><div class="w">
+<h2>Mes projets et TP</h2>
+<p class="lvl" style="margin-top:12px">Chaque projet me sert de preuve pour une ou plusieurs compétences, indiquées par les pastilles de couleur.</p>
+<div class="proj" id="pj"></div>
+</div></section>
+
+<style>
+#cv{padding:56px 0 64px;border-top:1px solid var(--line)}
+.cv{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:18px;margin-top:26px}
+.cv ul{margin:0;padding-left:20px}
+footer{background:var(--ink);color:var(--bg);padding:28px 0;font-size:15px}
+</style>
+<section id="cv"><div class="w">
+<h2>CV numérique</h2>
+<div class="cv">
+<div class="box"><h3>Formation</h3><ul>
+<li>BUT GEII, parcours Électronique et Systèmes Embarqués, IUT de Cergy-Pontoise (CY Cergy Paris Université), depuis 2025</li>
+<li>Bac STI2D, Lycée Galilée, Cergy</li></ul></div>
+<div class="box"><h3>Compétences techniques</h3><ul>
+<li>Langage C sur STM32 et Arduino</li><li>VHDL, Quartus II, FPGA Cyclone II</li><li>Proteus, Tinkercad, PlatformIO</li><li>Oscilloscope, générateur, mesures</li><li>Lecture de schémas, filtrage analogique, CAN/CNA, bus I2C</li></ul></div>
+<div class="box"><h3>Contact</h3><ul>
+<li>07 83 43 09 24</li><li>idriss.elimi22@outlook.fr</li><li>95000 Cergy</li>
+<li>Stage de 10 semaines à partir d'avril 2027</li></ul></div>
+</div>
+</div></section>
+<footer><div class="w">Idriss Elimi · BUT GEII 2e année · Portfolio S3, décembre 2026</div></footer>
+
+<script>
+{
+const C={concevoir:'var(--r)',verifier:'var(--b)',maintenir:'var(--a)',implanter:'var(--g)'};
+const N={concevoir:'Concevoir',verifier:'Vérifier',maintenir:'Maintenir',implanter:'Implanter'};
+const L=['Non traité','Insuffisant','À améliorer','Acquis','Maîtrisé','Expert'];
+const G=[[4,'Insuffisant'],[8,'Améliorable'],[12,'Acceptable'],[16,'Maîtrisé'],[20,'Expert']];
+const comps=[
+{id:'concevoir',ph:[['platine.jpg','Ma platine de l\'enregistreur vocal : conditionnement du micro, conversion, logique de commande, boutons REC, PLAY, RESET et LED']],lvl:'Niveau 2 : concevoir un système en fiabilisant les solutions proposées',note:13,stade:'Entre acceptable et maîtrisé',ue:'UE3.1 : 12,26 de moyenne au S3. Compétence validée en BUT1.',
+ac:[['Proposer des solutions techniques liées à l\'analyse fonctionnelle',3],['Dérisquer les solutions techniques retenues',3]],
+ce:[['Approche globale : nouvelles solutions technos, stratégie, besoin client',2],['Produire les documents techniques associés',3],['Communiquer de façon adaptée avec les acteurs',3]],
+res:['R3.08 Électronique','R3.ESE.15 Électronique spécialisée','R3.ESE.14 Informatique spécialisée','R3.01 Anglais','SAÉ enregistreur vocal'],
+pr:[['Enregistreur vocal : j\'ai découpé le système en fonctions (conditionnement du micro, conversion, mémoire, commande) et on a choisi les composants avec mon binôme : CAN AD7819, CNA AD7524, RAM BS62LV1024.','AC1 · CE1'],['Logique de commande FS4.9 : j\'ai écrit les équations et les chronogrammes sur papier avant de câbler. C\'est ma façon de dérisquer : je vérifie la logique avant de toucher à la platine.','AC2 · CE2'],['Remplacement de la RAM par le FPGA de la carte DE1 : une deuxième solution pour la même fonction mémoire.','AC1 · AC2'],['Fréquencemètre en VHDL : architecture en blocs (compteur, verrous, décodeurs 7 segments, base de temps) pensée avant de coder.','AC1 · CE2'],['Soutenance de la SAÉ en anglais, avec démonstration, pour un public non technique.','CE3']],
+r:['Je pars du cahier des charges et je découpe le système en fonctions. Pour chaque fonction, je m\'appuie sur ce que j\'ai vu en cours : l\'amplification et le filtrage en R3.08 pour le micro, le CAN et le CNA en R3.ESE.15, la logique combinatoire pour la commande. Avant de câbler, je fais les équations et les chronogrammes : ça me permet de trouver les erreurs sur papier plutôt que sur la platine.','Je me situe entre acceptable et maîtrisé. Je sais relier mes choix aux composantes : par exemple, la soutenance en anglais m\'a obligé à présenter le projet autrement qu\'à un technicien (CE3). Par contre, la composante « stratégie de l\'entreprise » reste peu traitée : je n\'ai jamais fait de chiffrage ni d\'étude de coût.','Le projet m\'a montré une tension entre le cahier des charges complet et le temps disponible : on a choisi d\'abord un montage qui marche (REC, PLAY, RESET) avant d\'ajouter des fonctions, plutôt que de tout viser et de ne rien finir. Avec le recul, j\'aurais dû anticiper le câblage de la RAM plus tôt : c\'est là qu\'on a perdu le plus de temps.'],
+rem:'La prochaine fois : comparer deux solutions par écrit avant de choisir (par exemple RAM externe ou FPGA, avec leurs avantages et leurs coûts) et faire un premier routage de carte au lieu de rester sur platine.'},
+{id:'verifier',ph:[['tp3_echantillonnage.jpg','TP numérisation : signal d\'entrée (jaune) et signal échantillonné en escalier (bleu), Te = 136 µs mesurée aux curseurs, soit Fe ≈ 7,35 kHz'],['tp3_fft.jpg','Spectre du signal échantillonné relevé à la FFT de l\'oscilloscope LeCroy'],['tp3_repliement.jpg','Repliement de spectre : avec Fin = 5 kHz, on obtient en sortie une sinusoïde à environ 1,97 kHz']],lvl:'Niveau 2 : mettre en place un protocole de tests pour valider le fonctionnement d\'un système',note:14,stade:'Entre acceptable et maîtrisé',ue:'UE3.2 : 11,68 de moyenne au S3. Compétence validée en BUT1.',
+ac:[['Identifier les tests et mesures à mettre en place pour valider un système',4],['Certifier le fonctionnement d\'un nouvel équipement',2]],
+ce:[['Tenir compte des spécificités matérielles',3],['Plan de tests pour une analyse quantitative et corrective',3],['Normes environnementales, réglementation, enjeux socio-économiques',1]],
+res:['R3.10 Physique appliquée','R3.08 Électronique','R3.06 Automatique','R3.09 Énergie'],
+pr:[['TP numérisation : j\'ai mesuré la période d\'échantillonnage aux curseurs (Te = 136 µs), relevé le spectre à la FFT, puis vérifié le théorème de Shannon en augmentant Fin jusqu\'au repliement de spectre.','AC1 · CE2'],['Fréquencemètre : j\'ai simulé chaque bloc VHDL (fenêtres, diviseurs) sous Quartus avant de tout assembler.','AC1 · CE2'],['Oscillateur Colpitts : j\'ai mesuré la fréquence au câble BNC puis à la sonde x10, car la capacité du câble modifie le circuit.','CE1'],['Filtres actifs sous Proteus : comparaison des réponses Butterworth, Chebyshev et Cauer pour choisir le filtre selon le besoin.','AC1 · CE2'],['Pont de Wien : mesure de f0 en mode XY et du taux de distorsion à la FFT.','AC1'],['Ligne de transmission : relevés à l\'oscilloscope comparés à la théorie.','CE2']],
+r:['Avant de mesurer, je me demande ce que je dois prouver et avec quel outil. Pour la fréquence d\'échantillonnage, j\'ai utilisé le mode STOP et les curseurs pour être précis ; pour le contenu fréquentiel, la FFT. Ensuite je compare avec la théorie vue en R3.10 et R3.08, et j\'explique l\'écart : sur le TP3, j\'ai pu expliquer la sinusoïde à 1,97 kHz par le repliement de spectre.','Je me situe entre acceptable et maîtrisé. Je tiens compte du matériel dans mes mesures (CE1) : sur le Colpitts, j\'ai vu que le câble BNC fausse la fréquence et qu\'il faut la sonde x10. Ce qui me manque : rédiger un protocole formel avant le TP et intégrer les normes (CE3), que je n\'ai presque jamais traitées.','J\'ai appris qu\'un test n\'a de valeur que si on sait ce qu\'on attend avant de mesurer. Sur le fréquencemètre, tester chaque bloc seul m\'a évité de chercher une erreur dans tout le système. Je vois une tension entre aller vite en TP et documenter chaque mesure : je documente encore trop peu.'],
+rem:'La prochaine fois : préparer un tableau de tests avant chaque projet (test, appareil, résultat attendu, résultat obtenu, conforme ou non) et me renseigner sur les normes qui s\'appliquent, par exemple en compatibilité électromagnétique.'},
+{id:'maintenir',lvl:'Niveau 1 : intervenir sur un système pour effectuer une opération de maintenance',note:12,stade:'Acceptable',ue:'UE3.3 : 11,50 de moyenne au S3. Nouvelle compétence cette année.',
+ac:[['Exécuter l\'entretien et le contrôle d\'un système en respectant une procédure',2],['Exécuter une opération de maintenance (corrective, préventive ou améliorative)',3],['Diagnostiquer un dysfonctionnement dans un système',3],['Identifier la cause racine d\'un dysfonctionnement',3]],
+ce:[['Prendre en compte la maintenance corrective, préventive et améliorative',2],['Communication proactive avec les différents acteurs',3],['Approche globale intégrant le numérique',3]],
+res:['R3.11 Maintenance','R3.08 Électronique','R3.12 Réseaux et cybersécurité','SAÉ enregistreur vocal'],
+pr:[['Soutenance de l\'enregistreur vocal : maintenance en direct, le prof enlève ou déplace un fil et on doit trouver la panne et la réparer devant lui.','AC2 · AC3 · CE2'],['Projet STM32 : le programme ne se téléversait pas. J\'ai trouvé la cause racine (mauvaise carte cible dans platformio.ini) au lieu de seulement réinstaller le logiciel, puis j\'ai réinstallé le pilote ST-Link.','AC3 · AC4 · CE3'],['Câblage de la logique de commande : recherche des fils et des signaux en défaut à l\'oscilloscope, étage par étage.','AC3']],
+r:['Quand ça ne marche pas, je regarde le symptôme, puis je mesure signal par signal en partant de l\'entrée jusqu\'à trouver l\'étage où le signal disparaît. Je m\'appuie sur le schéma et les chronogrammes que j\'ai faits pendant la conception. Pendant la soutenance, j\'expliquais à voix haute à mon binôme et au prof ce que je vérifiais (CE2).','Je me situe au stade acceptable. Je sais faire de la maintenance corrective et remonter à la cause racine, sur le matériel comme sur le logiciel (CE3). Ma limite : je n\'ai jamais fait de maintenance préventive, et je n\'ai pas encore suivi une procédure de maintenance écrite par quelqu\'un d\'autre.','J\'ai appris qu\'il faut chercher la vraie cause et pas seulement le symptôme : sur le STM32, réinstaller le logiciel ne servait à rien tant que la carte cible était fausse. Je me rends compte aussi qu\'un câblage propre et bien repéré rend la maintenance beaucoup plus rapide : sur ma platine, les fils de toutes les couleurs m\'ont fait perdre du temps.'],
+rem:'La prochaine fois : utiliser un code couleur des fils et noter chaque panne avec sa cause et sa solution. En stage, je veux découvrir la maintenance préventive sur des équipements réels.'},
+{id:'implanter',ph:[['fpga.jpg','Le montage relié par nappe à la carte FPGA DE1, qui remplace la RAM']],lvl:'Niveau 1 : réaliser un système en mettant en place une démarche qualité de conformité',note:13,stade:'Entre acceptable et maîtrisé',ue:'UE3.4 ESE : 12,36 de moyenne au S3. Nouvelle compétence cette année.',
+ac:[['Appliquer une procédure pour implanter les composants matériels / logiciels',4],['Évaluer la conformité du système',3]],
+ce:[['Gestion de projet, démarche qualité, contexte normatif',2],['Livrable conforme au cahier des charges et aux documents',3],['Accompagnement client associé à la démarche qualité',1]],
+res:['R3.ESE.14 Informatique spécialisée','R3.07 Informatique','R3.ESE.15 Électronique spécialisée'],
+pr:[['Thermomètre STM32 : programme en C (ADC, 2 afficheurs 7 segments, bouton °C/°F, UART à 115 200 bauds) téléversé sur la carte Nucleo, puis chaque exigence du cahier des charges vérifiée une par une.','AC1 · AC2 · CE2'],['Enregistreur vocal : mémoire implantée dans le FPGA de la carte DE1, reliée au montage par une nappe, à la place de la RAM.','AC1'],['Fréquencemètre : compilation et affectation des broches sur le FPGA Cyclone II selon la documentation de la carte.','AC1 · CE2'],['TP I2C : scanner de bus, capteur MCP9808 et bargraphe PCF8574 sous Arduino.','AC1'],['Rapport et présentation rendus pour le projet STM32.','CE2']],
+r:['Je suis une procédure : configuration, compilation, affectation des broches, téléversement. Ensuite je teste chaque fonction du cahier des charges une par une. Pour le STM32, j\'ai écrit le code en C moi-même, en m\'appuyant sur R3.ESE.14, y compris l\'initialisation de l\'UART à la main.','Je me situe entre acceptable et maîtrisé. Je sais évaluer si mon livrable est conforme au cahier des charges (AC2, CE2). Ce qui me manque : une vraie démarche qualité (CE1), avec une grille de conformité écrite, et l\'accompagnement d\'un client (CE3), que je n\'ai jamais eu à faire.','J\'ai appris à mettre mes programmes et mes montages sur de vraies cartes, et que ça marche rarement du premier coup : il faut vérifier la carte cible, les broches et les pilotes. Limite : l\'enregistreur vocal ne fait que REC, PLAY et RESET, la fonction PAUSE du cahier des charges n\'est pas faite.'],
+rem:'La prochaine fois : écrire une grille de conformité avec chaque exigence du cahier des charges avant de commencer, et la remplir à la fin, pour prouver ce qui est conforme et ce qui ne l\'est pas.'}];
+const it=([t,v],k)=>`<div class="it"><b>${k}</b> ${t}<div class="seg">${L.map((_,i)=>`<span class="${i<=v?'on':''}"></span>`).join('')}</div><small>${L[v]}</small></div>`;
+document.getElementById('comps').innerHTML=comps.map(c=>`<section class="comp" id="${c.id}" style="--c:${C[c.id]}"><div class="w">
+<div class="head"><span class="dot"></span><h2>${N[c.id]}</h2></div>
+<p class="lvl">${c.lvl}</p>
+<div class="top"><div class="box score"><b>${c.note}/20</b><span>Mon auto-évaluation : ${c.stade}</span><div class="bar">${G.map(([n,t])=>`<div class="${c.note>=n&&c.note<n+4?'on':''}">${t}<br>${n}</div>`).join('')}</div></div>
+<div class="box"><h3>Ressources mobilisées</h3><div class="res">${c.res.map(x=>`<span>${x}</span>`).join('')}</div><p style="margin:14px 0 0;color:var(--mute)">${c.ue}</p></div></div>
+<div class="grid">
+<div class="box"><h3>Apprentissages critiques</h3>${c.ac.map((x,i)=>it(x,'AC'+(i+1))).join('')}</div>
+<div class="box"><h3>Composantes essentielles</h3>${c.ce.map((x,i)=>it(x,'CE'+(i+1))).join('')}</div>
+<div class="box"><h3>Situations où j'ai mis en œuvre la compétence</h3><p style="color:var(--mute);font-size:15px">Les étiquettes renvoient aux apprentissages critiques (AC) et aux composantes essentielles (CE) prouvés.</p><ul class="p">${c.pr.map(([p,t])=>`<li>${p} <em class="tg">${t}</em></li>`).join('')}</ul></div>
+${(c.ph||[]).map(([f,t])=>`<figure class="ph"><img src="${f}" alt="${t}" loading="lazy"><figcaption>${t}</figcaption></figure>`).join('')}
+</div>
+<div class="refl"><div><strong>Je sais ${N[c.id].toLowerCase()} car j'agis…</strong>${c.r[0]}</div><div><strong>Le développement de ma compétence est au stade…</strong>${c.r[1]}</div><div><strong>J'ai appris car j'ai…</strong>${c.r[2]}</div><div><strong>Remarques</strong>${c.rem}</div></div>
+</div></section>`).join('');
+const pj=[
+['Enregistreur vocal','SAÉ semestre 3, en binôme','Conditionnement du micro (amplification, décalage, filtre du 2e ordre), conversion avec l\'AD7819 et l\'AD7524, mémorisation dans une RAM puis dans le FPGA de la carte DE1, et logique de commande. Le montage enregistre et rejoue la voix.',['concevoir','maintenir','verifier','implanter']],
+['Fréquencemètre numérique sur FPGA','Mini-projet, Quartus II, Cyclone II','Fréquencemètre à calibrage automatique écrit en VHDL : compteur, verrous, décodeurs 7 segments, fenêtre de mesure et base de temps, chaque bloc simulé.',['concevoir','verifier','implanter']],
+['Thermomètre sur STM32','Projet individuel, langage C','Capteur TMP36 lu par l\'ADC, affichage sur deux afficheurs 7 segments, bascule °C/°F par bouton et envoi des mesures en UART.',['implanter','maintenir']],
+['Cartes de mesure','Température et luminosité','Réalisation de cartes de mesure de température et de luminosité exploitées par microcontrôleur.',['concevoir','implanter']],
+['Bus I2C','TP informatique embarquée, Arduino','Scanner de bus, lecture du capteur de température MCP9808 et pilotage d\'un bargraphe via un PCF8574.',['implanter','verifier']],
+['Filtres actifs','TP, Proteus','Filtres en cellules du 2e ordre (Sallen-Key) et comparaison Butterworth, Chebyshev et Cauer.',['verifier','concevoir']],
+['Oscillateurs','TP, pont de Wien et Colpitts','Condition de démarrage, mesure de fréquence en mode XY et analyse spectrale (FFT, distorsion).',['verifier']],
+['Numérisation d\'un signal','TP, échantillonnage et Shannon','Mesure de la fréquence d\'échantillonnage, spectre à la FFT, filtre interpolateur et repliement de spectre.',['verifier']],
+['Ligne de transmission','TP de physique','Propagation sur câble coaxial, réflexions et adaptation d\'impédance observées à l\'oscilloscope.',['verifier']]];
+document.getElementById('pj').innerHTML=pj.map(([t,m,d,c])=>`<article class="pj"><h3>${t}</h3><div class="meta">${m}</div><p>${d}</p><div class="chips">${c.map(k=>`<i style="--c:${C[k]};${k==='maintenir'?'color:#111':''}">${N[k]}</i>`).join('')}</div></article>`).join('');
+}
+</script>
+</body>
+</html>
